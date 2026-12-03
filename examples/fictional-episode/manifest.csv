@@ -1,0 +1,4 @@
+asset_id,kind,path,shot_ids,required,rights_status
+A001,still,stills/A001.png,SC001_SH01|SC002_SH01,yes,pending
+A002,motion,motion/A002.mp4,SC001_SH02,yes,pending
+N001,narration,audio/N001.wav,SC001|SC002,yes,pending
